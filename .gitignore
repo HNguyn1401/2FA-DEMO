@@ -1,0 +1,26 @@
+# Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local database, session signing key, and generated QR images
+/users.db
+/users.db-*
+/instance/*
+!/instance/.gitkeep
+/static/qr/
+/static/qrcode.png
+/static/qrcode_verify.png
+
+# Local test artifacts and logs
+/cookies*.txt
+/c[0-9]*.txt
+/c_reg.txt
+/c_test.txt
+/c_v.txt
+/token*.txt
+/server.log
+/lỗi.jpg
+
+# Local editor extension runtime files
+/.github/modernize/.runtime/agent-hooks/

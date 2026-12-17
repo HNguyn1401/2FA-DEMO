@@ -1,0 +1,11 @@
+{
+  "name": "2FA Demo",
+  "image": "mcr.microsoft.com/devcontainers/python:0-3.11-bullseye",
+  "forwardPorts": [5000],
+  "portsAttributes": {
+    "5000": {
+      "label": "2FA Demo"
+    }
+  },
+  "postCreateCommand": "pip3 install --user -r requirements.txt"
+}

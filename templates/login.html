@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}&#272;&#259;ng nh&#7853;p{% endblock %}
+{% block content %}
+<div class="panel-head"><div><h2>&#272;&#259;ng nh&#7853;p</h2><p class="panel-subtitle">Nh&#7853;p th&#244;ng tin &#273;&#7875; truy c&#7853;p t&#224;i kho&#7843;n demo.</p></div><span class="step-pill">B&#432;&#7899;c 1 / 2</span></div>
+{% with messages = get_flashed_messages(with_categories=true) %}{% for category, msg in messages %}<div class="alert alert-{{ category }}">{{ msg }}</div>{% endfor %}{% endwith %}
+<form method="post">
+  <div class="field"><label for="email">&#272;&#7883;a ch&#7881; email</label><input id="email" name="email" type="email" placeholder="ban@example.com" autocomplete="username" required autofocus></div>
+  <div class="field"><label for="password">M&#7853;t kh&#7849;u</label><input id="password" name="password" type="password" placeholder="Nh&#7853;p m&#7853;t kh&#7849;u" autocomplete="current-password" required></div>
+  <button class="btn" type="submit">Ti&#7871;p t&#7909;c <span aria-hidden="true">&#8594;</span></button>
+</form>
+<div class="divider"></div><p class="form-foot">Ch&#432;a c&#243; t&#224;i kho&#7843;n? <a href="{{ url_for('register') }}">T&#7841;o t&#224;i kho&#7843;n demo</a></p>
+{% endblock %}
