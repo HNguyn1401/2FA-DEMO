@@ -1,11 +1,11 @@
 {% extends 'base.html' %}
 {% block title %}Tạo tài khoản{% endblock %}
 {% block content %}
-<div class="ed-auth">
+<div class="ed-auth ed-credentials">
   <header class="ed-auth-header">
     <p class="ed-label ed-auth-kicker"><span>Tài khoản demo</span><span>Bước 1 / 3</span></p>
-    <h2 class="ed-auth-title" id="register-title">Tạo <em class="ed-accent">tài khoản.</em></h2>
-    <p class="ed-auth-intro" id="register-instructions">Bắt đầu bằng email và mật khẩu của bạn.</p>
+    <h1 class="ed-auth-title" id="register-title">Tạo tài khoản<span class="ed-accent">.</span></h1>
+    <p class="ed-auth-intro" id="register-instructions">Tạo tài khoản bằng email và mật khẩu.</p>
   </header>
 
   {% with messages = get_flashed_messages(with_categories=true) %}
@@ -37,12 +37,12 @@
         <input class="ed-input" id="confirm_password" name="confirm_password" type="password" placeholder="Nhập lại mật khẩu" minlength="6" autocomplete="new-password" required>
       </div>
     </div>
-    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Tạo tài khoản</span><span aria-hidden="true">&#8594;</span></button>
+    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Tạo tài khoản</span></button>
   </form>
 
   <div class="ed-auth-alternate">
     <p>Đã có tài khoản?</p>
-    <a href="{{ url_for('login') }}">Đăng nhập <span aria-hidden="true">&#8594;</span></a>
+    <a href="{{ url_for('login') }}">Đăng nhập</a>
   </div>
 </div>
 {% endblock %}

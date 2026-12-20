@@ -1,10 +1,10 @@
 {% extends 'base.html' %}
 {% block title %}Bật xác thực 2FA{% endblock %}
 {% block content %}
-<div class="ed-auth ed-twofactor">
+<div class="ed-auth ed-twofactor ed-credentials">
   <header class="ed-auth-header">
     <p class="ed-label ed-auth-kicker"><span>Thiết lập TOTP</span><span>Bước 2 / 3</span></p>
-    <h2 class="ed-auth-title" id="setup-title">Bật xác thực <em class="ed-accent">2FA.</em></h2>
+    <h1 class="ed-auth-title" id="setup-title">Bật xác thực 2FA<span class="ed-accent">.</span></h1>
     <p class="ed-auth-intro" id="setup-instructions">Liên kết tài khoản với ứng dụng xác thực trên điện thoại.</p>
   </header>
 
@@ -40,7 +40,7 @@
       <label class="ed-field-label" for="token">Mã xác thực 6 số</label>
       <input class="ed-input ed-otp" id="token" name="token" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="000000" autocomplete="one-time-code" required autofocus aria-describedby="setup-code-help">
     </div>
-    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Xác nhận và bật 2FA</span><span aria-hidden="true">&#8594;</span></button>
+    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Xác nhận và bật 2FA</span></button>
   </form>
 
   <aside class="ed-twofactor-note" aria-label="Mã QR và trình duyệt tin cậy">

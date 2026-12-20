@@ -7,16 +7,16 @@
     <span class="ed-split-line ed-split-lower" data-split-lower>DEMO<span class="ed-split-period">.</span></span>
   </div>
   <span class="ed-eyebrow ed-secondary">Xác thực hai lớp</span>
-  <h1 class="ed-login-context-title" id="intro-title">Bảo vệ tài khoản thêm <em class="ed-accent">một bước.</em></h1>
+  <h2 class="ed-login-context-title" id="intro-title">Bảo vệ tài khoản thêm <em class="ed-accent">một bước.</em></h2>
   <p class="ed-shell-description">Mật khẩu là thông tin đăng nhập. Mã TOTP xác minh các trình duyệt mới; trình duyệt đã tin cậy sẽ được ghi nhớ trong 30 ngày.</p>
 </div>
 {% endblock %}
 {% block content %}
-<div class="ed-auth">
+<div class="ed-auth ed-credentials">
   <header class="ed-auth-header">
     <p class="ed-label ed-auth-kicker"><span>Tài khoản demo</span><span>Bước 1 / 2</span></p>
-    <h2 class="ed-auth-title" id="login-title">Đăng <em class="ed-accent">nhập.</em></h2>
-    <p class="ed-auth-intro" id="login-instructions">Nhập thông tin để truy cập tài khoản demo.</p>
+    <h1 class="ed-auth-title" id="login-title">Đăng nhập<span class="ed-accent">.</span></h1>
+    <p class="ed-auth-intro" id="login-instructions">Nhập email và mật khẩu để tiếp tục.</p>
   </header>
 
   {% with messages = get_flashed_messages(with_categories=true) %}
@@ -43,12 +43,12 @@
         <input class="ed-input" id="password" name="password" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password" required>
       </div>
     </div>
-    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Tiếp tục</span><span aria-hidden="true">&#8594;</span></button>
+    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Tiếp tục</span></button>
   </form>
 
   <div class="ed-auth-alternate">
     <p>Chưa có tài khoản?</p>
-    <a href="{{ url_for('register') }}">Tạo tài khoản demo <span aria-hidden="true">&#8594;</span></a>
+    <a href="{{ url_for('register') }}">Tạo tài khoản demo</a>
   </div>
 </div>
 {% endblock %}
