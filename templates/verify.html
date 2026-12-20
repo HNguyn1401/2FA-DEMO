@@ -1,11 +1,11 @@
 {% extends 'base.html' %}
 {% block title %}Xác minh đăng nhập{% endblock %}
 {% block content %}
-<div class="ed-auth ed-twofactor">
+<div class="ed-auth ed-twofactor ed-credentials">
   <header class="ed-auth-header">
     <p class="ed-label ed-auth-kicker"><span>Xác minh TOTP</span><span>Bước 2 / 2</span></p>
-    <h2 class="ed-auth-title" id="verify-title">Thêm một <em class="ed-accent">bước.</em></h2>
-    <p class="ed-auth-intro" id="verify-instructions">Mật khẩu đã đúng. Xác minh bằng ứng dụng của bạn.</p>
+    <h1 class="ed-auth-title" id="verify-title">Xác minh 2FA<span class="ed-accent">.</span></h1>
+    <p class="ed-auth-intro" id="verify-instructions">Nhập mã từ ứng dụng để hoàn tất đăng nhập.</p>
   </header>
 
   {% with messages = get_flashed_messages(with_categories=true) %}
@@ -36,12 +36,12 @@
       <label class="ed-field-label" for="token">Mã xác thực 2FA</label>
       <input class="ed-input ed-otp" id="token" name="token" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="000000" autocomplete="one-time-code" required autofocus aria-describedby="verify-code-help">
     </div>
-    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Xác minh và đăng nhập</span><span aria-hidden="true">&#8594;</span></button>
+    <button class="ed-button ed-button-block ed-auth-submit" type="submit"><span>Xác minh và đăng nhập</span></button>
   </form>
 
   <p class="ed-twofactor-note">Sau khi xác minh, trình duyệt này sẽ được tin cậy trong 30 ngày.</p>
   <div class="ed-auth-alternate">
-    <a href="{{ url_for('login') }}">Quay lại đăng nhập <span aria-hidden="true">&#8594;</span></a>
+    <a href="{{ url_for('login') }}">Quay lại đăng nhập</a>
   </div>
 </div>
 {% endblock %}

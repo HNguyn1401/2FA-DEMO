@@ -16,10 +16,14 @@
   </header>
 
   <main class="ed-container ed-shell" aria-label="Bảo mật tài khoản">
+    <section class="panel ed-shell-content" id="auth-content" tabindex="-1" aria-label="Nội dung tài khoản">
+      {% block content %}{% endblock %}
+    </section>
+
     <section class="ed-shell-context" aria-labelledby="intro-title">
       {% block context_identity %}
       <span class="ed-eyebrow ed-secondary">Xác thực hai lớp</span>
-      <h1 id="intro-title">Bảo vệ tài khoản thêm <em class="ed-accent">một bước.</em></h1>
+      <h2 id="intro-title">Bảo vệ tài khoản thêm <em class="ed-accent">một bước.</em></h2>
       <p class="ed-shell-description">Mật khẩu là thông tin đăng nhập. Mã TOTP xác minh các trình duyệt mới; trình duyệt đã tin cậy sẽ được ghi nhớ trong 30 ngày.</p>
       {% endblock %}
 
@@ -41,10 +45,6 @@
         </li>
       </ol>
       <p class="ed-shell-note">Bản demo minh họa luồng TOTP. Mã xác thực thay đổi mỗi 30 giây trong ứng dụng trên điện thoại.</p>
-    </section>
-
-    <section class="panel ed-shell-content" id="auth-content" tabindex="-1" aria-label="Nội dung tài khoản">
-      {% block content %}{% endblock %}
     </section>
   </main>
 
